@@ -6,13 +6,13 @@
 
 ## Обо мне
 
-### Ислам Евлоев
+### Ислам Чуриев
 
-**DevOps-инженер** · Назрань, Ингушетия · опыт ~9 месяцев
+**DevOps-инженер** · Назрань · ~9 месяцев опыта
 
-Администрирую **Linux**, автоматизирую на **Bash** и **Python**, разворачиваю и сопровождаю сервисы в **Docker** / **Docker Compose**, **Kubernetes** и **Helm**. Настраиваю **CI/CD** (GitLab), **Nginx**, мониторинг на **Prometheus** и **Grafana**, работаю с **PostgreSQL**, SQL и сетевым слоем (VPN, VLAN).
+Собираю и сопровождаю инфраструктуру: **Linux**, автоматизация на **Bash** и **Python**, контейнеры (**Docker**, **Compose**), оркестрация (**Kubernetes**, **Helm**). Держу сервисы в тонусе через **GitLab CI**, **Nginx**, **Prometheus** / **Grafana** и **PostgreSQL**.
 
-Сейчас DevOps в **Бизнес Акселераторе**. Прошёл стажировку в **центре развития компетенций**, участвовал в хакатонах **Smart Hackathon** и **«Дежурство»** (2-е место). Учусь в **ИнгГУ** и **Школе 21**, веду pet-проекты и домашнюю лабораторию на **Proxmox**.
+Сейчас работаю DevOps в **Бизнес Акселераторе**. До этого — стажировка в **центре развития компетенций**, хакатоны **Smart Hackathon** и **«Дежурство»** (2-е место). Параллельно учусь в **ИнгГУ** и **Школе 21**, дома кручу лабораторию на **Proxmox**.
 
 <table>
 <thead>
@@ -24,14 +24,14 @@
 <tbody>
 <tr>
 <td><strong>Образование</strong></td>
-<td>ИнгГУ (ИСИТ, бакалавр, неоконч.) · Школа 21 · Назрановский политехнический колледж</td>
+<td>ИнгГУ, ИСИТ (бакалавр, неоконч.) · Школа 21 · Назрановский политехнический колледж</td>
 </tr>
 <tr>
-<td><strong>Специализация</strong></td>
-<td>инфраструктура · CI/CD · observability · инцидент-менеджмент · надёжность</td>
+<td><strong>Фокус</strong></td>
+<td>надёжность · CI/CD · observability · инцидент-менеджмент</td>
 </tr>
 <tr>
-<td><strong>Формат работы</strong></td>
+<td><strong>Формат</strong></td>
 <td>Россия · полная занятость · на месте работодателя</td>
 </tr>
 </tbody>
@@ -46,29 +46,29 @@
 <tr>
 <th align="left">Период</th>
 <th align="left">Роль</th>
-<th align="left">Что делал</th>
+<th align="left">Чем занимался</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code>09.2026 — н.в.</code></td>
 <td><strong>DevOps-инженер</strong><br/><sub>Бизнес Акселератор</sub></td>
-<td>CI/CD, сопровождение сервисов, мониторинг и отладка доступности, веб-серверы, масштабирование, виртуализация</td>
+<td>CI/CD, сопровождение сервисов, мониторинг доступности, веб-серверы, масштабирование и виртуализация</td>
 </tr>
 <tr>
 <td><code>06.2026 — 07.2026</code></td>
-<td><strong>DevOps-инженер</strong> · Smart Hackathon<br/><sub>Академия цифрового развития · Магас</sub></td>
-<td>Удержание <code>/health</code> и <code>/api/leaderboard/teams</code> под инцидентами (RAM/CPU, disk I/O, spike, ротация секретов, нестабильность API); Grafana + Prometheus через SSH-туннель и node_exporter; limits/restart policy в Compose; фиксы api-gateway/nginx; cron для пароля Postgres; MTTR ~30–60 с; runbook</td>
+<td><strong>DevOps</strong> · Smart Hackathon<br/><sub>Академия цифрового развития · Магас</sub></td>
+<td>Держал платформу под искусственными инцидентами: нагрузка, disk I/O, spike, ротация секретов, нестабильность API. Поднял Grafana + Prometheus через SSH-туннель, ввёл limits и restart policy, починил gateway/nginx и Postgres-пароль через cron. MTTR типовых сбоев — 30–60 с, собрал runbook</td>
 </tr>
 <tr>
 <td><code>06.2026</code></td>
-<td><strong>DevOps / SRE</strong> · хакатон «Дежурство»<br/><sub>Академия цифрового развития · 2-е место, 420/600</sub></td>
-<td>Неделя дежурства под нагрузкой: IR, resource crisis, k6 spike, disk degradation, secret rotation, компрометация/майнер, сетевые отказы; SLO по пробе leaderboard; устранение host-персистентности</td>
+<td><strong>DevOps / SRE</strong> · «Дежурство»<br/><sub>Академия цифрового развития · 2-е место · 420/600</sub></td>
+<td>Неделя дежурства: resource crisis, k6-spike, деградация диска, ротация секретов, компрометация хоста, сетевые отказы. Закрыл host-персистентность, выстроил IR и удержал SLO по пробе leaderboard</td>
 </tr>
 <tr>
 <td><code>12.2025 — 03.2026</code></td>
-<td><strong>Стажёр DevOps-инженер</strong><br/><sub>центр развития компетенций · <a href="https://crc-group.ru/">crc-group.ru</a></sub></td>
-<td>Микросервисы, БД, Kubernetes, Helm, Nginx, мониторинг, CI/CD; 3 сервера с балансировкой нагрузки; защита доступности при DDoS</td>
+<td><strong>Стажёр DevOps</strong><br/><sub>центр развития компетенций · <a href="https://crc-group.ru/">crc-group.ru</a></sub></td>
+<td>Поднял микросервисный контур: Kubernetes, Helm, Nginx, мониторинг, CI/CD; три сервера с балансировкой; сохранил доступность при DDoS</td>
 </tr>
 <tr>
 <td><code>2024 — н.в.</code></td>
@@ -93,17 +93,17 @@
 <tbody>
 <tr>
 <td><a href="https://github.com/putniikiis/linux-devops"><strong>linux-devops</strong></a></td>
-<td>Администрирование Linux, bash-мониторинг, observability, сеть</td>
+<td>Практика Linux-администрирования: мониторинг, сеть, observability</td>
 <td>Bash · Prometheus · Grafana · Nginx</td>
 </tr>
 <tr>
 <td><a href="https://github.com/putniikiis/dotfiles"><strong>dotfiles</strong></a></td>
-<td>Снапшот Arch + Niri + iNiR: адаптивный install.sh, dual-monitor, systemd</td>
+<td>Рабочий стол Arch + Niri + iNiR: адаптивный install.sh, мониторы, systemd</td>
 <td>Bash · Python · Arch · Niri</td>
 </tr>
 <tr>
 <td><a href="https://github.com/putniikiis/niri-dotfiles"><strong>niri-dotfiles</strong></a></td>
-<td>Dotfiles Arch Linux, идемпотентная установка</td>
+<td>Ранний набор dotfiles под Arch с идемпотентной установкой</td>
 <td>Bash · Python · Arch</td>
 </tr>
 <tr>
@@ -113,7 +113,7 @@
 </tr>
 <tr>
 <td><a href="https://github.com/putniikiis/c-libraries"><strong>c-libraries</strong></a></td>
-<td>Утилиты и библиотеки C11</td>
+<td>Небольшие утилиты и библиотеки на C11</td>
 <td>C · Make · POSIX</td>
 </tr>
 <tr>
@@ -138,27 +138,27 @@
 <tbody>
 <tr>
 <td><strong>ОС и автоматизация</strong></td>
-<td>Ubuntu Server, администрирование Linux, SSH, cron, Bash, Python, hardening</td>
+<td>Ubuntu Server · Linux · SSH · cron · Bash · Python · hardening</td>
 </tr>
 <tr>
-<td><strong>Контейнеры и оркестрация</strong></td>
-<td>Docker, Docker Compose, Kubernetes, Helm, Blue-Green Deployment</td>
+<td><strong>Контейнеры</strong></td>
+<td>Docker · Compose · Kubernetes · Helm · Blue-Green</td>
 </tr>
 <tr>
-<td><strong>CI/CD и VCS</strong></td>
-<td>Git, GitLab CI, pipelines</td>
+<td><strong>CI/CD</strong></td>
+<td>Git · GitLab CI · pipelines</td>
 </tr>
 <tr>
 <td><strong>Observability</strong></td>
-<td>Prometheus, Grafana, мониторинг, анализ логов, алерты</td>
+<td>Prometheus · Grafana · логи · алерты</td>
 </tr>
 <tr>
 <td><strong>Данные</strong></td>
-<td>PostgreSQL, SQL, базы данных, резервное копирование</td>
+<td>PostgreSQL · SQL · бэкапы</td>
 </tr>
 <tr>
 <td><strong>Сеть и платформа</strong></td>
-<td>Nginx, HTTP, VPN, VLAN, Proxmox, сетевое оборудование</td>
+<td>Nginx · VPN · VLAN · Proxmox · сетевое оборудование</td>
 </tr>
 </tbody>
 </table>
@@ -251,13 +251,13 @@
 <a href="https://github.com/putniikiis"><img src="https://streak-stats.demolab.com/?user=putniikiis&stroke=e7e5e4&background=1c1917&ring=0891b2&fire=f59e0b&currStreakNum=e7e5e4&currStreakLabel=f59e0b&sideNums=e7e5e4&sideLabels=e7e5e4&dates=e7e5e4&hide_border=true" height="190" alt="contribution streak"/></a>
 </p>
 
-**График коммитов** · `июл 2025 — июл 2026`
+**График коммитов** · последние 12 месяцев
 
 <p align="center">
 <img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=putniikiis&bg_color=1c1917&color=0891b2&line=f59e0b&point=e7e5e4&area=true&hide_border=true" alt="activity graph"/>
 </p>
 
-**Contribution Snake** · `июл 2025 — июл 2026` · последние 12 месяцев
+**Contribution Snake**
 
 <p align="center">
 <picture>
