@@ -8,11 +8,11 @@
 
 ### Ислам Евлоев
 
-**Junior DevOps Engineer** · Назрань, Ингушетия
+**DevOps-инженер** · Назрань, Ингушетия · опыт ~9 месяцев
 
-Занимаюсь администрированием **Linux**, автоматизацией на **Bash** и **Python**, развёртыванием сервисов в **Docker** и **Kubernetes**. Настраиваю **CI/CD**, **Nginx**, мониторинг на **Prometheus** и **Grafana**, работаю с PostgreSQL, Redis и MongoDB.
+Администрирую **Linux**, автоматизирую на **Bash** и **Python**, разворачиваю и сопровождаю сервисы в **Docker** / **Docker Compose**, **Kubernetes** и **Helm**. Настраиваю **CI/CD** (GitLab), **Nginx**, мониторинг на **Prometheus** и **Grafana**, работаю с **PostgreSQL**, SQL и сетевым слоем (VPN, VLAN).
 
-Прошёл DevOps-стажировку в **SmartHelpDesk**, участвовал в **10-дневном DevOps-хакатоне** по платформе **Smart Hackathon**, учусь в **Школе 21** и **ИнгГУ**. Веду pet-проекты и домашнюю лабораторию на **Proxmox** и **Yandex Cloud**.
+Сейчас DevOps в **Бизнес Акселераторе**. Прошёл стажировку в **центре развития компетенций**, участвовал в хакатонах **Smart Hackathon** и **«Дежурство»** (2-е место). Учусь в **ИнгГУ** и **Школе 21**, веду pet-проекты и домашнюю лабораторию на **Proxmox**.
 
 <table>
 <thead>
@@ -24,15 +24,15 @@
 <tbody>
 <tr>
 <td><strong>Образование</strong></td>
-<td>ИнгГУ · Школа 21 — Linux → Bash → C</td>
+<td>ИнгГУ (ИСИТ, бакалавр, неоконч.) · Школа 21 · Назрановский политехнический колледж</td>
 </tr>
 <tr>
 <td><strong>Специализация</strong></td>
-<td>инфраструктура · автоматизация · observability · надёжность</td>
+<td>инфраструктура · CI/CD · observability · инцидент-менеджмент · надёжность</td>
 </tr>
 <tr>
 <td><strong>Формат работы</strong></td>
-<td>Россия · удалённо · открыт к предложениям</td>
+<td>Россия · полная занятость · на месте работодателя</td>
 </tr>
 </tbody>
 </table>
@@ -51,19 +51,29 @@
 </thead>
 <tbody>
 <tr>
-<td><code>июн 2026 · 10 дней</code></td>
-<td><strong>Участник</strong> · DevOps Hackathon<br/><sub>Smart Hackathon</sub></td>
-<td>Развёртывание микросервисной платформы на Docker Compose; удержание uptime <code>/health</code>; диагностика инцидентов, восстановление под нагрузкой; мониторинг, логи, runbook</td>
+<td><code>09.2026 — н.в.</code></td>
+<td><strong>DevOps-инженер</strong><br/><sub>Бизнес Акселератор</sub></td>
+<td>CI/CD, сопровождение сервисов, мониторинг и отладка доступности, веб-серверы, масштабирование, виртуализация</td>
 </tr>
 <tr>
-<td><code>09.2024 — 02.2025</code></td>
-<td><strong>DevOps Engineer (стажировка)</strong><br/><sub>SmartHelpDesk</sub></td>
-<td>Docker, Kubernetes, GitLab CI/CD, Nginx, Grafana, MinIO; hardening и восстановление после DDoS</td>
+<td><code>06.2026 — 07.2026</code></td>
+<td><strong>DevOps-инженер</strong> · Smart Hackathon<br/><sub>Академия цифрового развития · Магас</sub></td>
+<td>Удержание <code>/health</code> и <code>/api/leaderboard/teams</code> под инцидентами (RAM/CPU, disk I/O, spike, ротация секретов, нестабильность API); Grafana + Prometheus через SSH-туннель и node_exporter; limits/restart policy в Compose; фиксы api-gateway/nginx; cron для пароля Postgres; MTTR ~30–60 с; runbook</td>
+</tr>
+<tr>
+<td><code>06.2026</code></td>
+<td><strong>DevOps / SRE</strong> · хакатон «Дежурство»<br/><sub>Академия цифрового развития · 2-е место, 420/600</sub></td>
+<td>Неделя дежурства под нагрузкой: IR, resource crisis, k6 spike, disk degradation, secret rotation, компрометация/майнер, сетевые отказы; SLO по пробе leaderboard; устранение host-персистентности</td>
+</tr>
+<tr>
+<td><code>12.2025 — 03.2026</code></td>
+<td><strong>Стажёр DevOps-инженер</strong><br/><sub>центр развития компетенций · <a href="https://crc-group.ru/">crc-group.ru</a></sub></td>
+<td>Микросервисы, БД, Kubernetes, Helm, Nginx, мониторинг, CI/CD; 3 сервера с балансировкой нагрузки; защита доступности при DDoS</td>
 </tr>
 <tr>
 <td><code>2024 — н.в.</code></td>
 <td><strong>Pet-проекты</strong><br/><sub>GitHub</sub></td>
-<td><a href="https://github.com/putniikiis/linux-devops">linux-devops</a> · <a href="https://github.com/putniikiis/niri-dotfiles">niri-dotfiles</a> · <a href="https://github.com/putniikiis/monorepo">monorepo</a></td>
+<td><a href="https://github.com/putniikiis/linux-devops">linux-devops</a> · <a href="https://github.com/putniikiis/dotfiles">dotfiles</a> · <a href="https://github.com/putniikiis/monorepo">monorepo</a></td>
 </tr>
 </tbody>
 </table>
@@ -85,6 +95,11 @@
 <td><a href="https://github.com/putniikiis/linux-devops"><strong>linux-devops</strong></a></td>
 <td>Администрирование Linux, bash-мониторинг, observability, сеть</td>
 <td>Bash · Prometheus · Grafana · Nginx</td>
+</tr>
+<tr>
+<td><a href="https://github.com/putniikiis/dotfiles"><strong>dotfiles</strong></a></td>
+<td>Снапшот Arch + Niri + iNiR: адаптивный install.sh, dual-monitor, systemd</td>
+<td>Bash · Python · Arch · Niri</td>
 </tr>
 <tr>
 <td><a href="https://github.com/putniikiis/niri-dotfiles"><strong>niri-dotfiles</strong></a></td>
@@ -123,27 +138,27 @@
 <tbody>
 <tr>
 <td><strong>ОС и автоматизация</strong></td>
-<td>Ubuntu Server, SSH, cron, bash, Python, hardening</td>
+<td>Ubuntu Server, администрирование Linux, SSH, cron, Bash, Python, hardening</td>
 </tr>
 <tr>
-<td><strong>Контейнеры</strong></td>
-<td>Docker, Docker Compose, Helm, Kubernetes</td>
+<td><strong>Контейнеры и оркестрация</strong></td>
+<td>Docker, Docker Compose, Kubernetes, Helm, Blue-Green Deployment</td>
 </tr>
 <tr>
 <td><strong>CI/CD и VCS</strong></td>
-<td>Git, GitLab, pipelines, reverse proxy</td>
+<td>Git, GitLab CI, pipelines</td>
 </tr>
 <tr>
 <td><strong>Observability</strong></td>
-<td>Prometheus, Grafana, алерты, анализ логов</td>
+<td>Prometheus, Grafana, мониторинг, анализ логов, алерты</td>
 </tr>
 <tr>
 <td><strong>Данные</strong></td>
-<td>PostgreSQL, Redis, MongoDB, SQL, резервное копирование</td>
+<td>PostgreSQL, SQL, базы данных, резервное копирование</td>
 </tr>
 <tr>
 <td><strong>Сеть и платформа</strong></td>
-<td>Nginx, VPN, iptables, Proxmox, Yandex Cloud</td>
+<td>Nginx, HTTP, VPN, VLAN, Proxmox, сетевое оборудование</td>
 </tr>
 </tbody>
 </table>
@@ -203,13 +218,6 @@
 </tr>
 <tr>
 <td>
-<img src="assets/icons/telegram.svg" width="20" height="20" alt="Telegram" align="center"/>
-&nbsp; <strong>Telegram</strong>
-</td>
-<td><a href="https://t.me/yettalor">@yettalor</a></td>
-</tr>
-<tr>
-<td>
 <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="20" height="20" alt="Discord" align="center"/>
 &nbsp; <strong>Discord</strong>
 </td>
@@ -221,6 +229,10 @@
 &nbsp; <strong>Email</strong>
 </td>
 <td><a href="mailto:islam06evloev@gmail.com">islam06evloev@gmail.com</a></td>
+</tr>
+<tr>
+<td>&nbsp; <strong>Телефон</strong></td>
+<td><a href="tel:+79994929582">+7 (999) 492-95-82</a></td>
 </tr>
 </tbody>
 </table>
